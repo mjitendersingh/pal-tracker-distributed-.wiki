@@ -1,6 +1,5 @@
 Jar dependencies graph:
-graph.dot.png 
-graph.dot.png
+![](https://palexternal.slack.com/files/UAD4CT399/F01UUMXL539/graph.dot.png)
 
 
 Some lightweight load test tools (Q's from the scaling lab):
