@@ -1,3 +1,37 @@
+
+
+App Continuum Slide deck
+https://deck.appcontinuum.io/ (edited) 
+4:39
+App Continuum website:
+https://www.appcontinuum.io/
+Application continuum
+Application continuum - evolution of a cloud native architecture
+The application continuum describes the evolution of a cloud native architecture. This website and codebase will make you a better developer. 
+
+https://blogs.oracle.com/developers/fallacies-of-distributed-systems
+blogs.oracle.comblogs.oracle.com
+Fallacies of distributed systems
+This post describes the eight fallacies of distributed systems. These fallacies were statements made by Peter Deutsch and others at Sun Microsystems, and they explain the false assumptions that people make about distributed systems.
+
+TAS Overview Google Slides: https://docs.google.com/presentation/d/1tvXFgvV27bGYRVB3eqUIA8CcqdwjQc_HLt-0k-LrK0Y/edit#slide=id.g7ea4a9dfdf_0_1813
+
+It is "SAGA". https://microservices.io/patterns/data/saga.html
+microservices.io
+Microservices Pattern: Sagas
+Implement transactions using a saga, which is sequence of local transactions 
+
+https://tanzu.vmware.com/developer/
+tanzu.vmware.comtanzu.vmware.com
+VMware Tanzu Developer Center
+VMware Tanzu Developer Center provides tools for DevOps engineers, automation experts, and developers. Explore blog postings, guides, code samples, and more.
+
+The following workshop contains the slides and accompany videos of what Bill talked about:
+https://tanzu.vmware.com/developer/workshops/cnd-deploy-practices/
+tanzu.vmware.comtanzu.vmware.com
+Building and Deploying a Cloud Native Application
+You will build and deploy a web application on a modern container orchestration platform, and learn cloud native principles along the way. 
+
 Jar dependencies graph:
 ![](https://palexternal.slack.com/files/UAD4CT399/F01UUMXL539/graph.dot.png)
 
