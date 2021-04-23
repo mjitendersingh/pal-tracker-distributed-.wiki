@@ -1,3 +1,21 @@
+Jar dependencies graph:
+graph.dot.png 
+graph.dot.png
+
+
+Some lightweight load test tools (Q's from the scaling lab):
+https://jmeter.apache.org/
+https://gatling.io/
+Gatling Open-Source Load TestingGatling Open-Source Load Testing
+Gatling Open-Source Load Testing – For DevOps and CI/CD
+Gatling is an open-source load testing tool for web applications, designed for DevOps
+
+Example for 3rd party logging (Data dog):
+https://www.datadoghq.com/blog/collecting-pcf-logs/
+datadoghq.comdatadoghq.com
+Collecting Pivotal Platform logs and metrics
+Learn about tools operators and developers can use to view and collect Pivotal Platform logs and metrics.
+
 ## Reference materials on Microservices
 - [MonolithFirst](https://martinfowler.com/bliki/MonolithFirst.html)
 - [Don’t start with a monolith](https://martinfowler.com/articles/dont-start-monolith.html)
@@ -9,6 +27,7 @@
 - [Monolith to Microservices: Evolutionary Patterns to Transform Your Monolith]
   (https://smile.amazon.com/Monolith-Microservices-Evolutionary-Patterns-Transform/dp/1492047848/ref=sr_1_3?crid=3DNLL2GV8BVND&dchild=1&keywords=microservices+sam+newman&qid=1602278452&sprefix=microservices+sam%2Caps%2C159&sr=8-3)
 - [Refactoring Databases](https://smile.amazon.com/Refactoring-Databases-Evolutionary-paperback-Addison-Wesley/dp/0321774515/ref=sr_1_3?dchild=1&keywords=database+refactoring&qid=1602278543&sr=8-3)
+
 
 
 
