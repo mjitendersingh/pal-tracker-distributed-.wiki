@@ -1,0 +1,18 @@
+## Reference materials on Microservices
+- [MonolithFirst](https://martinfowler.com/bliki/MonolithFirst.html)
+- [Don’t start with a monolith](https://martinfowler.com/articles/dont-start-monolith.html)
+- [Microservice Prerequisites](https://martinfowler.com/bliki/MicroservicePrerequisites.html)
+## Reference materials on Database refactoring
+- [Chapter 5: Splitting the Monolith" from "Building Microservices"
+  written by Sam Newman (O'Reilly)]
+ (https://smile.amazon.com/Building-Microservices-Designing-Fine-Grained-Systems/dp/1491950358/ref=sr_1_3?crid=O30N4C7P4G8&dchild=1&keywords=building+microservices&qid=1602278414&sprefix=building+mi%2Caps%2C155&sr=8-3)
+- [Monolith to Microservices: Evolutionary Patterns to Transform Your Monolith]
+  (https://smile.amazon.com/Monolith-Microservices-Evolutionary-Patterns-Transform/dp/1492047848/ref=sr_1_3?crid=3DNLL2GV8BVND&dchild=1&keywords=microservices+sam+newman&qid=1602278452&sprefix=microservices+sam%2Caps%2C159&sr=8-3)
+- [Refactoring Databases](https://smile.amazon.com/Refactoring-Databases-Evolutionary-paperback-Addison-Wesley/dp/0321774515/ref=sr_1_3?dchild=1&keywords=database+refactoring&qid=1602278543&sr=8-3)
+
+
+
+
+
+
+
