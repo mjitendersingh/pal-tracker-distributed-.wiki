@@ -62,7 +62,20 @@ Learn about tools operators and developers can use to view and collect Pivotal P
 - [Refactoring Databases](https://smile.amazon.com/Refactoring-Databases-Evolutionary-paperback-Addison-Wesley/dp/0321774515/ref=sr_1_3?dchild=1&keywords=database+refactoring&qid=1602278543&sr=8-3)
 
 
+### Useful presentations on OAuth2
+-  [OAuth2 overview presentation](https://www.slideshare.net/SangShin1/spring4-security-oauth2?qid=2163e6e6-ae99-48b0-afcc-88380b8724d8&v=&b=&from_search=1)
+-  [OAuth2 in cloud native environment presentation (slides 7 to 37)](https://www.slideshare.net/WillTran1/enabling-cloud-native-security-with-oauth2-and-multitenant-uaa?qid=2c77ae8e-b2d5-4319-baad-1cd1eb8fec42&v=&b=&from_search=1)
+-  [OAuth and OpenID Connect](https://www.youtube.com/watch?v=996OiexHze0&ab_channel=OktaDev)
+-  [Explain it to Me I'm 5: OAuth2 and OpenID](https://www.youtube.com/watch?v=5th6CSQTdpM&ab_channel=SpringDeveloper)
+slideshare.netslideshare.net
+Spring4 security oauth2
 
+https://www.slideshare.net/WillTran1/enabling-cloud-native-security-with-oauth2-and-multitenant-uaa?qid=2c77ae8e-b2d5-4319-baad-1cd1eb8fec42&v=&b=&from_search=1
+
+https://www.youtube.com/watch?v=996OiexHze0
+
+https://www.youtube.com/watch?v=5th6CSQTdpM
+1 Spring Security: OAuth2Spring Security: OAuth2 1 Sang ShinSang Shin ““Code with Passion!”Code with Passion!” 
 
 
 
